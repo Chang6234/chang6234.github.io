@@ -186,8 +186,12 @@ h2::after {
 
 h3 {
 	border-bottom: none;
+	border-left: 3px solid var(--umn-gold);
+	color: var(--ink);
 	font-size: 1.08rem;
-	margin: 1.2rem 0 0.45rem;
+	font-weight: 700;
+	margin: 1.5rem 0 0.6rem;
+	padding-left: 0.6rem;
 }
 
 p {
@@ -232,6 +236,15 @@ ol {
 }
 
 #layout-content > ul > li > p:first-child > a:first-child {
+	font-weight: 700;
+}
+
+#layout-content > ul.research-focus > li {
+	margin-bottom: 0.3rem;
+}
+
+span.paper-title {
+	color: var(--umn-maroon);
 	font-weight: 700;
 }
 
@@ -283,6 +296,10 @@ table.imgtable td {
 table.imgtable td:first-child {
 	padding-right: 1.55rem;
 	width: 242px;
+}
+
+table.imgtable td + td {
+	vertical-align: middle;
 }
 
 table.imgtable img {
